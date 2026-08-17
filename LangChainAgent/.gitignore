@@ -1,0 +1,5 @@
+# Project-local overrides; repository-wide rules live in ../.gitignore.
+.env
+myenv/
+__pycache__/
+*.py[cod]
